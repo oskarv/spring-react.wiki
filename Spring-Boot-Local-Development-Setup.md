@@ -69,5 +69,5 @@
       - Run As
       - Java Application
       - Find class `EvolvingTodoApplication.java`
-        - This will **not** pull dependencies if anything is missing
+        - This will **not** pull dependencies if anything is missing (to pull dependencies build workspace or execute maven goal `clean install`)
     - As a result application will run on port 8080
