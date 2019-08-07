@@ -1,7 +1,6 @@
 ## Steps for setting up frontend (React.js) project on Windows  
 * Node (version 8+)
 
-<br>
 Client code was set up using create-react-app as a template. <br>
 Docs can be found [here](https://facebook.github.io/create-react-app/).
 
