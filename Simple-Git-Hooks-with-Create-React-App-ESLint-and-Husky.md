@@ -37,8 +37,8 @@ First step is configuring eslint for you project. Only precondition is having No
       } <br />
 
 6) Now you should be set and you can run eslint on your project. Navigate to src/ directory, open terminal <br />
-   and run "eslint src/**/*.js" <br />
-   You should see number of errors and warnings, fix them by running elsint fix script: "eslint --fix src/**/*.js" <br />
+   and run `eslint src/**/*.js` <br />
+   You should see number of errors and warnings, fix them by running elsint fix script: `eslint --fix src/**/*.js` <br />
    This will fix almost all errors and warnings, if there are any left you have to manually fix them. <br />
    That should be really easy since eslint gives you exact line and descriptive/googleable error about whats wrong. <br />
    One example (and probably the only one) that you have to manually fix is serviceWorker.js file that <br />
