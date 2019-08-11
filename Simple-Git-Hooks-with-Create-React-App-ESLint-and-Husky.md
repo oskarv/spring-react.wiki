@@ -59,13 +59,42 @@ You should be all set on ESLint at this point, right now it's really easy to set
 1) Install Husky: navigate to src/ directory, open terminal and run "npm install husky --save-dev" <br />
 
 2) Add "husky": section in package.json <br />
-  // package.json <br />
 ```
+  // package.json
   {
     "husky": {
       "hooks": {
         "pre-commit": "npm run lint",
         "pre-push": "npm run test"
+      }
+    }
+  }
+```
+
+3) Now we have Git Hooks for commit and push actions. Every time you run `git commit` Husky will run "pre-commit" script so it will run "npm run lint", it will only let you commit your changes if validation passes. <br /> 
+Same goes for `git push` Husky will run "pre-push" script that runs "npm run test" and lets you push only if all tests are passing.
+
+4) **Optional** What if we want to run both test and lint scripts pre commit or pre push? <br>  
+   We can do that by adding new script in package.json: <br />
+```
+  // package.json
+  {
+    "scripts": {
+      ...
+      "test:all": "set CI=true && react-scripts test && npm run lint",
+    }
+  }
+```
+Setting CI=true is for making sure jest runs tests only ones and not run them in watch mode, since watch mode does not make sense for git hooks. Syntax above is for windows, on mac it should be something like:  <br />
+`"test:all": "CI=true react-scripts-ts test && npm run lint"`
+Now all we need to do is pass new script in pre-commit or pre-push hook in package.json
+```
+  // package.json
+  {
+    "husky": {
+      "hooks": {
+        "pre-commit": "npm run lint",   // only lint on commit
+        "pre-push": "npm run test:all"  // run new script on push
       }
     }
   }
