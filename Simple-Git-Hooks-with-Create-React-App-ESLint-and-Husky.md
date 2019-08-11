@@ -54,6 +54,8 @@ First step is configuring eslint for you project. Only precondition is having No
      }, <br />
    You can run these scripts with npm by running: **npm run lint** and **npm run lint:fix** <br />
 
+### Git Hook with Husky
+
 You should be all set on ESLint at this point, right now it's really easy to set up Git Hooks using Husky.  <br />
 
 1) Install Husky: navigate to src/ directory, open terminal and run "npm install husky --save-dev" <br />
