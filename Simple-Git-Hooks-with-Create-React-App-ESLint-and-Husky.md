@@ -29,9 +29,11 @@ First step is configuring eslint for you project. Only precondition is having No
         ], <br />
    3) Add any custom rules you want/need in "rules": section, here is [the list](https://eslint.org/docs/rules/) off all 
       eslint rules, bellow is an example off adding rule that semicolon is mandatory: <br />
-      "rules": { <br />
-        **"semi": [2, "always"]** <br />
+    ```
+      "rules": {
+        "semi": [2, "always"]
       } <br />
+    ```
 
 6) Now you should be set and you can run eslint on your project. Navigate to src/ directory, open terminal and run `eslint src/**/*.js` <br />
    You should see number of errors and warnings, fix them by using `--fix` flag: `eslint --fix src/**/*.js` <br />
