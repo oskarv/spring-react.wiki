@@ -32,7 +32,7 @@ First step is configuring eslint for you project. Only precondition is having No
     ```
       "rules": {
         "semi": [2, "always"]
-      } <br />
+      }
     ```
 
 6) Now you should be set and you can run eslint on your project. Navigate to src/ directory, open terminal and run `eslint src/**/*.js` <br />
