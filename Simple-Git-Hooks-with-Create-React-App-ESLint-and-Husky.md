@@ -13,9 +13,7 @@ First step is configuring eslint for you project. Only precondition is having No
 
 4) Install eslint plugin for react "npm install -g eslint-plugin-react" <br />
 
-5) Running init script created eslint config file in your src/ directory called .eslintrc.* ( * depending on config <br />
-   format you choose when answering questions on step 3, i recommend json format ) <br />
-   There are few customization we need to do in .eslintrc.* file  <br />
+5) Running init script created eslint config file in your src/ directory called .eslintrc.* ( * depending on config format you choose when answering questions on step 3, i recommend json format ) There are few customization we need to do in .eslintrc.* file  <br />
    1) In "env": section add _jest_ , not adding jest will make eslint error out on jest specific functions <br />
       like _describe_ and _it_: <br />
       "env": { <br />
@@ -29,8 +27,8 @@ First step is configuring eslint for you project. Only precondition is having No
           **"eslint:recommended",** <br />
           **"plugin:react/recommended"** <br />
         ], <br />
-   3) Add any custom rules you want/need in "rules": section, here is [the list](https://eslint.org/docs/rules/) <br />
-      off all eslint rules, bellow is an example off adding rule that semicolon is mandatory: <br />
+   3) Add any custom rules you want/need in "rules": section, here is [the list](https://eslint.org/docs/rules/) off all 
+      eslint rules, bellow is an example off adding rule that semicolon is mandatory: <br />
       "rules": { <br />
         **"semi": [2, "always"]** <br />
       } <br />
