@@ -7,10 +7,9 @@ First step is configuring eslint for you project. Only precondition is having No
 2) Navigate to src/ directory, which is directory where package.json file is located.  
 
 3) run "eslint --init" <br />
-   Answer question about your eslint usage, framework you are using, code style etc <br />
-   Set of questions is changing over time as eslint evolves so i'm not gonna post them here, since in a few months <br />
-   they will probably be outdated. <br />
-   You can play if safe and choose all defaults. <br />
+   Answer question about your eslint usage, framework you are using, code style etc. Set of questions is changing over time 
+   as eslint evolves so i'm not gonna post them here, since in a few months they will probably be outdated. You can play if 
+   safe and choose all defaults. <br />
 
 4) Install eslint plugin for react "npm install -g eslint-plugin-react" <br />
 
