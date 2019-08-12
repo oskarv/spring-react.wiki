@@ -33,22 +33,24 @@ First step is configuring eslint for you project. Only precondition is having No
         **"semi": [2, "always"]** <br />
       } <br />
 
-6) Now you should be set and you can run eslint on your project. Navigate to src/ directory, open terminal <br />
-   and run `eslint src/**/*.js` <br />
-   You should see number of errors and warnings, fix them by running elsint fix script: `eslint --fix src/**/*.js` <br />
+6) Now you should be set and you can run eslint on your project. Navigate to src/ directory, open terminal and run `eslint src/**/*.js` <br />
+   You should see number of errors and warnings, fix them by using `--fix` flag: `eslint --fix src/**/*.js` <br />
    This will fix almost all errors and warnings, if there are any left you have to manually fix them. <br />
    That should be really easy since eslint gives you exact line and descriptive/googleable error about whats wrong. <br />
-   One example (and probably the only one) that you have to manually fix is serviceWorker.js file that <br />
-   create-react-app creates, it will have few console related error that you can fix <br />
-   by adding /* eslint-disable no-console */ on top of the serviceWorker.js file. <br />
+   One example that you have to manually fix is serviceWorker.js file that create-react-app creates, it will have few 
+   console related errors that you can fix by adding `/* eslint-disable no-console */` on top of the serviceWorker.js file. 
+   <br />
 
 7) You don't really want to always run linter manually from terminal, add npm scripts that run linter: <br />
    Open package.json file, in "scripts": section add new eslint scripts <br />
-     "scripts": { <br />
-       ... <br />
-       "lint": "eslint src/**/*.js", <br />
-       "lint:fix": "eslint --fix src/**/*.js" <br />
-     }, <br />
+     ```
+     // package.json
+     "scripts": {
+       // ... 
+       "lint": "eslint src/**/*.js",
+       "lint:fix": "eslint --fix src/**/*.js"
+     },
+    ```
    You can run these scripts with npm by running: **npm run lint** and **npm run lint:fix** <br />
 
 ### Git Hook with Husky
