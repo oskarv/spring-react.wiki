@@ -44,7 +44,7 @@ I would suggest always setting Istanbul using first way we discussed with covera
 Istanbul has many properties that let you customize your coverage report. Same of the most useful or interesting are:  
   
 Property **collectCoverageFrom** lets you define from what sources you want, and more importantly don't want to collect coverage from.  
-You always want to exclude node_modules directory, some thing party code, test files and so on. Using collectCoverageFrom property makes configuring that really easy.  Excluding is done with negation operator "!"  
+You always want to exclude node_modules directory, some third party code, test files and so on. Using collectCoverageFrom property makes configuring that really easy.  Excluding is done with negation operator "!"  
 ```
 "jest": {
     "collectCoverageFrom": [
@@ -60,7 +60,7 @@ You always want to exclude node_modules directory, some thing party code, test f
 ***
   
 Property **coverageThreshold** will enforce minimum threshold for coverage results. You can enforce minimums for every entry Istanbul measures: branches, methods, lines and statements.  
-Cool thing here is that other that global thresholds you can them up for any separate directory and even for every file!   
+Cool thing here is that other then global thresholds you can set them up for any separate directory and even for every file!   
 
 ```
   "jest": {
@@ -78,5 +78,5 @@ Cool thing here is that other that global thresholds you can them up for any sep
   }
 ```
 
-There are many more Jest properties, you can really go deep and make configuration that's perfect for you project.  
+There are many more Jest properties, you can really go deep and make configuration that's perfect for your project.  
 Check them out on Jest [documentation](https://github.com/facebook/jest/blob/master/docs/Configuration.md). 
