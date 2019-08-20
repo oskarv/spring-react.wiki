@@ -36,7 +36,7 @@ Second way of turning on Istanbul is using `collectCoverage` property that is fa
     }
   }
 ```
-Doing this will make every test run collect coverage and generate report which is way less flexible that using `--coverage` flag and can have big performance impact.  
+Doing this will make every test run collect coverage and generate report which is way less flexible then using `--coverage` flag and can have big performance impact.  
 I would suggest always setting Istanbul using first way we discussed with coverage flag. That way you will have completely flexible configuration that will allow you to only pay the overhead of collecting coverage when you actually need coverage report.  
 
 ### Custom coverage configuration
