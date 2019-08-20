@@ -6,7 +6,7 @@ The catch here is that Istanbul is not running by default when you create your a
 There are two ways of running Istanbul along side Jest when test scripts are executed.
 Both are really simple.  
   
-First is running your tests with --coverage flag. Let's and a new npm script that will use Istanbul to generate coverage report after running tests:  
+First is running your tests with --coverage flag. Let's add new npm script that will use Istanbul to generate coverage report after running tests:  
 ```
   //package.json
   {
